@@ -8,8 +8,8 @@ ja:
         invalid: 'フォーマットが異なります' #invalid_format
         not_a_number: '数値である必要があります' # must be number
         taken: '名前はすでに使用されています' # name_in_use
-        too_long: '制限{{count}}字' # character_limit
-        too_short: '{{count}}字以上' # character_minimum
+        too_long: '制限%{count}字' # character_limit
+        too_short: '%{count}字以上' # character_minimum
       models:
         page:
           attributes:
@@ -60,7 +60,7 @@ ja:
       allow_password_reset?: 'パスワードをリセットする'
   content: 'コンテンツ'
   content_type: 'Content-Type'
-  creating_status: '作成中 {{model}}&#8230;'
+  creating_status: '作成中 %{model}&#8230;'
   date:
     abbr_day_names: [日, 月, 火, 水, 木, 金, 土]
     abbr_month_names: [~, 1月, 2月, 3月, 4月, 5月, 6月, 7月, 8月, 9月, 10月, 11月, 12月]
@@ -150,16 +150,16 @@ ja:
   remove: '削除'
   remove_layout: 'レイアウトを削除'
   remove_page: 'ページを削除'
-  remove_pages: '{{pages}}を削除'
+  remove_pages: '%{pages}を削除'
   remove_snippet: 'スニペットを削除'
   remove_tab: 'タブを削除'
   remove_user: 'ユーザーを削除'
   required: '必要'
   resource_controller:
-    not_found: "{{humanized_model_name}} が見つかりませんでした。"
-    removed: "{{humanized_model_name}}を削除しました。."
-    saved: "{{humanized_model_name}}を保存しました。"
-    update_conflict: "読み込み時と比べて、{{humanized_model_name}}に変更があります。このまま保存すると、変更を失う可能性があります。"
+    not_found: "%{humanized_model_name} が見つかりませんでした。"
+    removed: "%{humanized_model_name}を削除しました。."
+    saved: "%{humanized_model_name}を保存しました。"
+    update_conflict: "読み込み時と比べて、%{humanized_model_name}に変更があります。このまま保存すると、変更を失う可能性があります。"
     validation_errors: "Validation errors occurred while processing this form. Please take a moment to review the form and correct any input errors before continuing."
   reviewed: 'レビュー'
   roles: 'ロール'
@@ -185,7 +185,7 @@ ja:
     layouts:
       remove_warning: '本当に下記のレイアウトを<strong class="warning">削除</strong>してよろしいでしょうか?<strong class="warning">(元に戻せません！)</strong>'   
     pages: 
-      remove_warning: '本当に下記の{{pages}}を<strong class="warning">削除</strong>してよろしいでしょうか?<strong class="warning">(元に戻せません！)</strong>'
+      remove_warning: '本当に下記の%{pages}を<strong class="warning">削除</strong>してよろしいでしょうか?<strong class="warning">(元に戻せません！)</strong>'
     snippets:
       remove_warning: '本当に下記のスニペットを<strong class="warning">削除</strong>してよろしいでしょうか?<strong class="warning">(元に戻せません！)</strong>'
     users: 
